@@ -169,27 +169,3 @@ jupyter notebook notebooks/stock_time_series_analysis.ipynb
 Select the python kernel and run all cells sequentially.
 
 ---
-
-## 🎥 Internship Demo Video Script
-For your submission, a demo video showing your terminal, codebase, and charts is highly recommended. Here is a professional 3-minute script you can record:
-
-*   **0:00 - 0:30 | Introduction**:
-    > *"Hi everyone, my name is ANSH. Today, I am presenting my submission for Synent Technologies Data Science Internship Task 7: Time Series Analysis. I have developed a complete industry-grade quantitative pipeline analyzing real historical stock price data of Netflix from 2018 to 2022."*
-*   **0:30 - 1:15 | Project Structure & Setup**:
-    > *(Show VS Code file explorer)*
-    > *"Our project structure is highly organized: we have the `data` directory holding the real Netflix historical dataset `NFLX.csv`, `src` holding our modularized Python scripts, `notebooks` containing our interactive Jupyter environment, and `outputs/charts` where our visual dashboards are generated. I've also included a Geometric Brownian Motion simulation script as an auxiliary theoretical tool."*
-*   **1:15 - 2:15 | Code Execution & Analysis Pipeline**:
-    > *(Run `python src/time_series_analysis.py` in the terminal)*
-    > *"Let's execute the main time series pipeline. The terminal prints detailed preprocessing milestones: sorting chronologically, setting datetime index, removing duplicates, and forward-filling missing values. It then outputs trend analysis statistics, including the +61.32% nominal return, the annualized historical volatility of 42.23%—which matches the growth asset profile of Netflix—and an outstanding volume correlation of 0.5788, verifying that extreme price events occur on high volume. We also inspect monthly seasonality where June is our peak month, and validate a baseline SMA forecast showing a 12.00% MAPE over the final 60 days."*
-*   **2:15 - 3:00 | Visual Dashboards & Conclusion**:
-    > *(Open generated charts from `outputs/charts/` one by one)*
-    > *"Here are the 8 premium-grade, dark-themed charts saved automatically. The closing price features a beautiful gradient fill. We see 30-day and 100-day SMAs with Green/Red Crossover indicators. The return distribution shows a classic financial bell curve with standard deviation bands. Volume bars are colored based on positive green or negative red days. Our monthly seasonality chart clearly highlights our best-performing and weakest months. Finally, the actual vs simple SMA forecast showcases the tracking lag of moving averages in high-volatility regimes. This project is internship-ready, completely modular, and fully documented. Thank you!"*
-
----
-
-## 📤 What to Upload on GitHub
-To make your repository stand out to the internship reviewers:
-1.  Keep the standard folder structure: `src/`, `notebooks/`, `data/`, and `outputs/`.
-2.  Do **not** upload your virtual environment files (`.venv/` or `.env` - already managed by `.gitignore`).
-3.  Commit `data/NFLX.csv` so the repo is immediately clones-and-runs.
-4.  Include the high-quality charts inside your `outputs/charts/` directory to make your repository profile look stunning!
